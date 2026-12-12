@@ -1,2 +1,3 @@
-# robot-cts-name-filter-team-b-tools-project-1
-Robot CTS GitHub connector fixtures
+# robot-cts-name-filter fixture
+
+Fixture of github/03.filters_repository_names.
